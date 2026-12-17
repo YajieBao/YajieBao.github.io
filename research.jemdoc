@@ -2,14 +2,6 @@
 = Research
 
 == Preprints
-- [https://arxiv.org/pdf/2610.14907 Minimum Volume Optimal Transport for Multivariate Conformal Prediction]\n
-Chuchen Zhang, Haojie Ren, Zhaojun Wang, Yajie Bao and Changliang Zou.\n
-arxiv, 2026+.
-
-- [https://arxiv.org/pdf/2610.11625 FissionGuard: Testing Local Watermark Proportions with FDR Control]\n
-Zijian Wei, Yajie Bao, Haojie Ren and Zhen Chen.\n
-arxiv, 2026+.
-
 - [https://arxiv.org/pdf/2610.10271 Interval Localization for Multiple Change-points with Error Rate Control]\n
 Zijian Wei, Yajie Bao, Haojie Ren and Nan Chen.\n
 arxiv, 2026+.
@@ -45,6 +37,18 @@ Yajie Bao and Yuyang Liu.\n
 
 
 == Conference publication
+- One-Hit Detection in Generative Sampling: Optimal Stopping and Conformal Calibration\n
+Yang Hu, Haojie Ren, Yajie Bao and Changliang Zou.\n
+/International Conference on Learning Representations (ICLR)/, 2027.
+
+- [https://arxiv.org/pdf/2610.14907 Minimum Volume Optimal Transport for Multivariate Conformal Prediction]\n
+Chuchen Zhang, Haojie Ren, Zhaojun Wang, Yajie Bao and Changliang Zou.\n
+/International Conference on Learning Representations (ICLR)/, 2027.
+
+- [https://arxiv.org/pdf/2610.11625 FissionGuard: Testing Local Watermark Proportions with FDR Control]\n
+Zijian Wei, Yajie Bao, Haojie Ren and Zhen Chen.\n
+/International Conference on Learning Representations (ICLR)/, 2027.
+
 - [https://openreview.net/pdf?id=bt4Ahpemmi Conformal Robustness Control: A New Strategy for Robust Decision]\n
 Yang Hu, Jieren Tan, Changliang Zou, Yajie Bao\* and Haojie Ren\*.\n
 /International Conference on Learning Representations (ICLR)/, Oral, 2026.
