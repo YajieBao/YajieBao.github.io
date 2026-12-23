@@ -1,10 +1,6 @@
 # jemdoc: menu{MENU}{index.html}, nofooter
 = Research
 
-Grouped by first arXiv submission year when available; otherwise by publication year.
-
-\# Equal contribution · \* Corresponding author
-
 == 2026
 
 - One-Hit Detection in Generative Sampling: Optimal Stopping and Conformal Calibration\n
@@ -100,3 +96,5 @@ Yajie Bao, Weidong Liu, Xiaojun Mao and Weijia Xiong.\n
 - [http://proceedings.mlr.press/v130/bao21a.html One-Round Communication Efficient Distributed M-Estimation]\n
 Yajie Bao and Weijia Xiong.\n
 /International Conference on Artificial Intelligence and Statistics (AISTATS)/, 2021.
+
+\# Equal contribution · \* Corresponding author
